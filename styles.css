@@ -1,0 +1,14 @@
+body{ font-family: Inter, Roboto, sans-serif; margin:0; padding:0; background:#f5f7fb }
+.center-screen{ display:flex; align-items:center; justify-content:center; flex-direction:column; height:100vh }
+.btn{ background:#2b6cb0; color:white; padding:8px 14px; border-radius:8px; border:none; cursor:pointer }
+.btn.small{ padding:6px 10px; font-size:14px }
+.container{ padding:20px; max-width:900px; margin:20px auto }
+header{ display:flex; justify-content:space-between; align-items:center }
+.card{ background:white; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-top:12px }
+.mode-grid{ display:flex; gap:16px }
+.card .card{ cursor:pointer }
+.post-card{ background:white; padding:12px; margin:10px 0; border-radius:8px }
+input, textarea{ width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ddd }
+
+
+---
